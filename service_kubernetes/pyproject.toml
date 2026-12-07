@@ -1,0 +1,23 @@
+[project]
+name = "service-kubernetes"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Martin", email = "martin.jimenez.388@mi.unc.edu.ar" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.165.2",
+    "keras-image-helper>=0.0.2",
+    "numpy>=2.5.5",
+    "onnxruntime>=1.32.0",
+    "uvicorn>=0.56.0",
+]
+
+[project.scripts]
+service-kubernetes = "service_kubernetes:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
