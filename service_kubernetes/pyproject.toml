@@ -12,6 +12,7 @@ dependencies = [
     "keras-image-helper>=0.0.2",
     "numpy>=2.5.5",
     "onnxruntime>=1.32.0",
+    "requests>=2.34.2",
     "uvicorn>=0.56.0",
 ]
 
