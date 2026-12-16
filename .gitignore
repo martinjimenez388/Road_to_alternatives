@@ -1,4 +1,8 @@
-# Ignore all CSV files
 .ipynb_checkpoints/
+.vscode/
+.venv/
+anaconda_projects/
+__pycache__/
 *.csv
 *.onnx.data
+*.py[cod]
